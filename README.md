@@ -41,10 +41,10 @@ Recommended filament: PETG, ABS/ASA<br>
 Motor mount: 3 walls, 50% gyroid infill<br>
 Wing section behind the motor mount: 2 walls, 3% Adaptive Cubic / 2% lattice infill<br>
 All other parts: single wall, 3% Adaptive Cubic / 2% lattice infill<br>
-<br>
 You can try reinforcing some key structures<br>
-推荐PETG,ABS/ASA<br>
+<br>
 
+推荐PETG,ABS/ASA<br>
 电机座3层壁50%螺旋体填充<br>
 电机座后段机翼2层壁3%自适应立方体/2%侧向向晶格填充<br>
 其余单层壁3%自适应立方体/2%侧向向晶格填充<br>
