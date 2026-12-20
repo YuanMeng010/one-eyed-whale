@@ -83,7 +83,7 @@
 | M3 螺栓 | ×40 | 5.6 × 1.0 | 2 | 尾碳管–尾翼圆管（前后各1颗） |
 | M3 螺栓 | ×14 (1颗), ×18 (1颗) | 5.6 × 1.0 | 2 | 电池底座–机身底部（1颗），机头前–电池底座（1颗） |
 | M2 螺钉 | ×10 | 4.2 × 0.8 | 4 | 图传底座–机头底部/电池底座 |
-| M2 螺钉 | ×12 | 4.2 × 0.8 | 2 | 机头前内部固定（无M2螺母预留） |
+| M2 螺钉 | ×12 | 4.2 × 0.8 | 2 | 机头前内部固定（不装M2螺母） |
 | M2 螺钉 | ×12 (2颗), ×10 (1颗) | 4.2 × 0.8 | 3 | 舱盖/舱盖顶–机头中 |
 | M2 螺钉 | ×10 | 4.2 × 0.8 | 4 | 飞控底座（60×40）–电池底座/机身 |
 | M2 螺钉 | ×12 | 4.2 × 0.8 | 2 | 电池底座前段–电池底座后段拼接处（左右各1颗，沿机身纵向） |
@@ -94,8 +94,8 @@
 | M2 螺钉 | ×12 | 4.2 × 0.8 | 2 | 尾翼圆管上的方向舵摇臂/连杆（前）与方向舵（后） |
 | M2 螺钉 | ×12 | 4.2 × 0.8 | 2 | 升降舵共轴连接件–升降舵/尾翼圆管 |
 | M2 螺钉 | ×25 (1颗), ×12 (1颗) | 4.2 × 0.8 | 2 | 升降舵连接件与升降舵舵机摇臂 |
-| M3 螺母（螺母预留） | — | 预留孔 Ø8 × 6，内径 3.2 | 39 | 每颗M3螺栓位置均有1个螺母预留 |
-| M2 螺母 | — | Ø4.8 × 3，内径 2.2 | 31 | 除机头前2颗螺钉外，每颗M2螺钉均配1个螺母预留（含电池底座前后段拼接处2颗） |
+| M3 螺母 | — | — | 39 | 每颗M3螺栓位置配1颗 |
+| M2 螺母 | — | Ø4.8 × 3，内径 2.2 | 31 | 除机头前2颗螺钉外，每颗M2螺钉配1颗（含电池底座前后段拼接处2颗） |
 
 **重量估算与材料建议**（按CAD实体体积计算，含螺栓头）
 
@@ -109,7 +109,7 @@
 
 **推荐购买铝合金螺栓和螺钉**（优先 7075-T6，6061-T6 也可以且更容易买到）。铝合金重量约为钢的 1/3：全部螺栓/螺钉从碳钢的约 78 g 降到约 27 g，可减重约 51 g；对 1 m 翼展飞机强度足够，也有利于减轻尾部重量。注意铝合金螺纹较软：不要过度拧紧，建议加少量螺纹胶（如乐泰243）防松；经常拆装的部位（舱盖、舵机舱盖、电池底座等）可多备几颗。
 
-**螺母重量提示**：上表只统计螺栓/螺钉（含头部）；模型里的 39 个“螺母预留”只是打印件上的预留孔，不是螺母。若另计螺母：M3螺母 39 颗碳钢约 16–20 g、铝合金约 6 g；M2螺母 31 颗碳钢约 4–6 g、铝合金约 1–2 g。按铝合金螺栓+螺母，整机紧固件总重按约 35–40 g 预留；若用碳钢/不锈钢则约 95–105 g（含垫片和略长规格可按约 100 g 预留）。
+**螺母重量提示**：上表只统计螺栓/螺钉（含头部）；螺母需另计：M3螺母 39 颗碳钢约 16–20 g、铝合金约 6 g；M2螺母 31 颗碳钢约 4–6 g、铝合金约 1–2 g。按铝合金螺栓+螺母，整机紧固件总重按约 35–40 g 预留；若用碳钢/不锈钢则约 95–105 g（含垫片和略长规格可按约 100 g 预留）。
 
 ### 动力
 
@@ -215,7 +215,7 @@ Total: 39 M3 bolts + 33 M2 screws = 72 pcs in 11 length specs. The two new batte
 | M3 bolt | ×40 | 5.6 × 1.0 | 2 | Tail carbon tube–printed tail boom tube, fore and aft |
 | M3 bolt | ×14 (1), ×18 (1) | 5.6 × 1.0 | 2 | Battery tray–fuselage bottom (1), nose cone–battery tray (1) |
 | M2 screw | ×10 | 4.2 × 0.8 | 4 | VTX mount–nose bottom / battery tray |
-| M2 screw | ×12 | 4.2 × 0.8 | 2 | Nose cone internal fixing (no M2 nut pocket modelled) |
+| M2 screw | ×12 | 4.2 × 0.8 | 2 | Nose cone internal fixing (no M2 nut) |
 | M2 screw | ×12 (2), ×10 (1) | 4.2 × 0.8 | 3 | Canopy / canopy top–mid-nose |
 | M2 screw | ×10 | 4.2 × 0.8 | 4 | Flight controller mount (60×40)–battery tray / fuselage |
 | M2 screw | ×12 | 4.2 × 0.8 | 2 | Battery tray front–rear joint (1 per side, along the fuselage) |
@@ -226,7 +226,7 @@ Total: 39 M3 bolts + 33 M2 screws = 72 pcs in 11 length specs. The two new batte
 | M2 screw | ×12 | 4.2 × 0.8 | 2 | Rudder servo arm / pushrod (front) and rudder (rear) on the tail boom |
 | M2 screw | ×12 | 4.2 × 0.8 | 2 | Elevator coaxial linkage–elevator / tail boom tube |
 | M2 screw | ×25 (1), ×12 (1) | 4.2 × 0.8 | 2 | Elevator linkage and elevator servo arm |
-| M3 nut (nut pocket) | — | pocket Ø8 × 6, ID 3.2 | 39 | One nut pocket at every M3 bolt location |
+| M3 nut | — | — | 39 | One M3 nut at every M3 bolt location |
 | M2 nut | — | Ø4.8 × 3, ID 2.2 | 31 | At every M2 screw except the 2 nose-front screws (including the 2 at the battery-tray front–rear joint) |
 
 **Weight estimate & material recommendation** (from CAD solid volumes; heads included)
@@ -241,7 +241,7 @@ Assumptions: density steel 7.85 g/cm³, 304 stainless 7.93 g/cm³, titanium 4.43
 
 **Recommended purchase: aluminum alloy bolts and screws** (7075-T6 preferred; 6061-T6 is fine and easier to find). They weigh about one third of steel: all bolts/screws drop from ~78 g (steel) to ~27 g (aluminum), saving ~51 g. This is strong enough for a 1 m aircraft and also reduces weight at the tail. Note that aluminum threads are softer than steel: do not over-tighten, use a little threadlocker (e.g. Loctite 243), and keep a few spare screws for frequently removed parts (canopy, servo covers, battery tray).
 
-**Nut weight note**: The table above counts bolts/screws only (heads included); the 39 "nut pockets" in the model are pockets in printed parts, not real nuts. If nuts are counted separately: 39 M3 nuts ≈ 16–20 g in steel or ≈ 6 g in aluminum; 31 M2 nuts ≈ 4–6 g in steel or ≈ 1–2 g in aluminum. Budget about 35–40 g for all fasteners if using aluminum alloy bolts and nuts; with carbon/stainless steel budget about 95–105 g (≈100 g allows for washers and slightly longer standard screws).
+**Nut weight note**: The table above counts bolts/screws only (heads included). Nuts are counted separately: 39 M3 nuts ≈ 16–20 g in steel or ≈ 6 g in aluminum; 31 M2 nuts ≈ 4–6 g in steel or ≈ 1–2 g in aluminum. Budget about 35–40 g for all fasteners if using aluminum alloy bolts and nuts; with carbon/stainless steel budget about 95–105 g (≈100 g allows for washers and slightly longer standard screws).
 
 ### Propulsion
 
